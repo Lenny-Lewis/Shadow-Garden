@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+body {
+    min-width: 100dvw;
+    min-height: 100dvh;
+    margin: 0;
+    padding: 0;
+    background:
+      radial-gradient(circle at top, rgba(173, 216, 230, 0.12), transparent 35%),
+      linear-gradient(180deg, #050505 0%, #0d1117 100%);
+    color: antiquewhite;
+    scroll-behavior: smooth;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+section {
+    width: 100%;
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 24px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 32px;
+  margin: 0 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(4, 8, 15, 0.72);
+  color: white;
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.navbar-brand h2 {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+}
+
+.navbar-kicker {
+  color: #7dd3fc;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.links a {
+  color: #e5e7eb;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 999px;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.links a:hover {
+  color: white;
+  background: rgba(125, 211, 252, 0.12);
+  transform: translateY(-1px);
+}
+
+.samurai {
+  width: 320px;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(13, 18, 28, 0.96), rgba(6, 9, 15, 0.98));
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.28);
+  text-align: left;
+}
+
+.samurai-media {
+  height: 220px;
+  overflow: hidden;
+}
+
+.samurai img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.samurai-content {
+  padding: 18px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.samurai h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.samurai p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #a1a1aa;
+  display: -webkit-box;
+  -webkit-line-clamp: 7;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex: 1;
+}
+
+.samurai,
+.samurai img,
+.links a {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.samurai:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.34);
+}
+
+@media (max-width: 720px) {
+  .navbar {
+    margin: 0;
+    padding: 16px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .links {
+    flex-wrap: wrap;
+  }
+
+  .card-grid {
+    padding: 20px;
+  }
+
+  .samurai {
+    width: 100%;
+    max-width: 360px;
+  }
+}
