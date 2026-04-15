@@ -1,5 +1,6 @@
 import Navbar from "../components/navbar.jsx";
 import Cards from "../components/card.jsx";
+
 const Homepage = () => {
     const gameData = [
         {
@@ -34,8 +35,32 @@ const Homepage = () => {
         
     
     return(
-        <section id="garden" >
+        <section id="home">
             <Navbar />
+            <div className="hero">
+                <div className="hero-copy">
+                    <span className="hero-kicker">Arcade Curation</span>
+                    <h1>Enter the Garden of handpicked games and cinematic worlds.</h1>
+                    <p>
+                        ShadowGarden brings together stylish fighters, neon-drenched adventures, sports staples, and timeless classics in one place. Browse the collection, watch the highlights, and find your next obsession.
+                    </p>
+                    <div className="hero-actions">
+                        <a href="#games" className="hero-primary">Browse Games</a>
+                        <a href="#about" className="hero-secondary">Watch the Story</a>
+                    </div>
+                </div>
+                <div className="hero-panel">
+                    <p className="hero-panel-label">Featured Drop</p>
+                    <h2>5 standout titles</h2>
+                    <p>
+                        Fast combat, open worlds, football management, and platforming classics selected to keep the page varied and sharp.
+                    </p>
+                </div>
+            </div>
+            <div className="section-heading" id="games">
+                <span>Collection</span>
+                <h2>Games in the Garden</h2>
+            </div>
             <div className="card-grid">
                 {gameData.map((item, index) => (
                     <Cards
